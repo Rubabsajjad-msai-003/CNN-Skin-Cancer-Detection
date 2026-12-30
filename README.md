@@ -1,49 +1,112 @@
-# CNN-Skin-Cancer-Detection
-Skin Cancer Classification using CNN, featuring image processing, deep learning model training, and prediction using Python and TensorFlow
 # CNN-Based Skin Cancer Detection
 
 ## Project Overview
-This project uses Deep Learning and Convolutional Neural Networks (CNN) to classify skin cancer images. The model is developed using Python and TensorFlow/Keras.
 
-## Objectives
+This project focuses on skin cancer image classification using Deep Learning and Convolutional Neural Networks (CNN). The model is developed using Python and TensorFlow/Keras in Google Colab to classify skin lesion images.
+
+The main purpose of this project is to apply deep learning techniques to medical image classification and explore the use of CNNs in skin cancer detection.
+
+## Project Objectives
+
 - Develop a CNN model for skin cancer image classification.
-- Preprocess and analyze skin lesion images.
-- Train and evaluate the deep learning model.
-- Predict skin cancer categories from input images.
+- Perform image preprocessing and preparation.
+- Train a deep learning model using skin lesion images.
+- Evaluate the model's classification performance.
+- Save the trained model for future predictions.
 
-## Technologies Used
+## Technologies and Tools Used
+
 - Python
 - Google Colab
-- TensorFlow / Keras
+- TensorFlow
+- Keras
 - NumPy
 - Pandas
 - Matplotlib
 - Scikit-learn
+- Google Drive
+- GitHub
 
-## Project Files
-- `CNN_Skin_Cancer.ipynb` – Jupyter Notebook containing data preprocessing, CNN model development, training, and evaluation.
-- `skin_cancer_cnn_model.keras` – Trained CNN model.
-- `requirements.txt` – Required Python libraries.
+## Dataset
 
-## Model
-The CNN model is trained on a skin cancer image dataset and saved in Keras format for future predictions.
+The project uses a skin cancer image dataset for training and evaluation of the CNN model.
 
-## How to Use
-1. Clone or download this repository.
-2. Install the required dependencies.
-3. Load the trained model.
-4. Provide a skin lesion image for prediction.
+The dataset contains skin lesion images used for image classification.
 
-## Load the Trained Model
+
+## Project Notebook
+
+The complete implementation, including data preprocessing, CNN architecture, model training, and evaluation, is available in Google Colab.
+
+**[Open CNN Skin Cancer Detection Notebook](https://colab.research.google.com/drive/1MMtA3lyhHcKEipoZYZuPRl-se_3ROmwY?usp=drive_link)**
+
+## Trained CNN Model
+
+The trained CNN model is saved in Keras format and hosted on Google Drive due to its file size.
+
+- **Model File:** `skin_cancer_cnn_model.keras`
+- **Model Format:** Keras (.keras)
+- **Model Size:** Approximately 58 MB
+
+**[Download Trained CNN Model]((https://colab.research.google.com/drive/1MMtA3lyhHcKEipoZYZuPRl-se_3ROmwY?usp=drive_link))
+
+## How to Load the Trained Model
+
+Install the required TensorFlow library:
+
+```bash
+pip install tensorflow
+```
+
+Load the trained model using:
 
 ```python
 from tensorflow.keras.models import load_model
 
 model = load_model("skin_cancer_cnn_model.keras")
+
+print("CNN model loaded successfully!")
 ```
 
+## Model Development Workflow
+
+1. Dataset collection and loading.
+2. Image preprocessing.
+3. Data preparation for CNN training.
+4. CNN architecture development.
+5. Model training.
+6. Model evaluation.
+7. Saving the trained model.
+8. Future prediction using the saved model.
+
+## Repository Structure
+
+```text
+CNN-Skin-Cancer-Detection/
+│
+├── CNN_Skin_Cancer.ipynb
+├── README.md
+└── requirements.txt
+```
+
+The trained model is hosted separately on Google Drive.
+
+## Future Improvements
+
+- Develop an interactive web application for skin cancer classification.
+- Improve model accuracy through hyperparameter tuning.
+- Apply data augmentation techniques.
+- Evaluate the model on additional unseen images.
+- Deploy the model using Streamlit.
+
 ## Disclaimer
-This project is developed for educational and research purposes only. Its predictions are not a substitute for professional medical diagnosis.
+
+This project is developed for educational and academic purposes only. The model is not intended to replace professional medical advice, diagnosis, or treatment. Its predictions should not be used as the sole basis for medical decisions.
 
 ## Author
-Student Project – CNN Skin Cancer Detection
+
+**Student Academic Project**
+
+**Project Title:** CNN-Based Skin Cancer Detection
+
+**Tools:** Python, TensorFlow, Keras, Google Colab, GitHub
